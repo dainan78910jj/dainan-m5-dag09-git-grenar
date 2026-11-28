@@ -18,10 +18,19 @@ Skriv ut `git log --oneline --graph --all` direkt efter att du klonat. Klistra i
 Klistra in `git log --oneline --graph --all` efter merge:
 
 ```
-(klistra in)
+*   dc5c900 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'meny-nyheter'
+|\
+| * 19e54c1 (meny-nyheter) Add kanelbulle on menu
+* | 67c5631 Add phone number
+|/
+* 80f70d6 Step 1
+* 5a5841d Modul 5 i TypeScript med Vite
+* 3804533 Add files via upload
+* f7a13a4 Add files via upload
+* c9a0075 Initial commit
 ```
 
-Fråga: Vad är skillnaden mellan en _fast-forward_-merge och en merge som skapar en egen merge-commit? Svara med egna ord:
+Fråga: Vad är skillnaden mellan en _fast-forward_-merge och en merge som skapar en egen merge-commit? Svara med egna ord: A fast-forward merge simply moves the branch pointer forward without creating a new commit. A non-fast-forward merge generates a dedicated merge commit to preserve branch history.
 
 ## 3. Konflikten
 
