@@ -37,16 +37,20 @@ Fråga: Vad är skillnaden mellan en _fast-forward_-merge och en merge som skapa
 Klistra in filen med konfliktmarkörerna, precis som den såg ut innan du löste den:
 
 ```
-<<<<<<< HEAD
+<<<<<< HEAD
 Helger: 10–17
 =======
 Helger: 09–18
->>>>>>> opening-hours-summer
+>>>>>> opening-hours-summer
 ```
 
 Fråga: Vad betyder `<<<<<<< HEAD`, `=======` och `>>>>>>> grennamn`?
 
+- <<<<<<< HEAD marks the start of the current branch’s version. ======= separates the two versions, while >>>>>>> branch-name marks the end of the incoming branch’s version.
+
 Hur löste du den, och varför blev det så?
+
+- I kept the current value (Helger: 10–17), removed all conflict markers, added the file, and committed the merge. This happened because both branches changed the same line differently.
 
 ## 4. Ångra
 
