@@ -56,6 +56,10 @@ Hur löste du den, och varför blev det så?
 
 Vad är skillnaden mellan `git restore`, `git revert` och `git reset`? Vilken är säkrast när ändringen redan är pushad?
 
+- restore is for discarding uncommitted files.
+- revert is for discarding changes from a commit. (safest)
+- reset is for discarding uncommitted and staged files.
+
 ## 5. Pull request
 
 Länk till din pull request (på ditt eget repo):
